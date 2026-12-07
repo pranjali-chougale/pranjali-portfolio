@@ -1,0 +1,409 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pranjali Chougale | Student Portfolio</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #090d20;
+  color: #f5f3ff;
+  line-height: 1.7;
+}
+
+header {
+  padding: 20px 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #111735;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  border-bottom: 1px solid #292f58;
+}
+
+.logo {
+  color: #c4a5ff;
+  font-size: 21px;
+  font-weight: bold;
+}
+
+nav a {
+  color: #e5e1ff;
+  text-decoration: none;
+  margin-left: 18px;
+  font-size: 14px;
+}
+
+nav a:hover {
+  color: #c4a5ff;
+}
+
+.hero {
+  min-height: 85vh;
+  padding: 90px 10%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  background:
+    radial-gradient(circle at 80% 20%, #39236b 0, transparent 35%),
+    linear-gradient(135deg, #101735, #090d20);
+}
+
+.tag {
+  color: #c4a5ff;
+  letter-spacing: 3px;
+  font-size: 13px;
+  text-transform: uppercase;
+}
+
+.hero h1 {
+  font-size: clamp(38px, 7vw, 68px);
+  margin: 18px 0;
+  line-height: 1.15;
+}
+
+.hero h1 span {
+  color: #b99aff;
+}
+
+.hero p {
+  max-width: 650px;
+  color: #c5c8dc;
+  font-size: 17px;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 28px;
+  padding: 12px 24px;
+  background: #8b5cf6;
+  color: white;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: bold;
+  width: fit-content;
+}
+
+section {
+  padding: 75px 10%;
+}
+
+.section-title {
+  font-size: 32px;
+  margin-bottom: 12px;
+  color: #c4a5ff;
+}
+
+.section-intro {
+  color: #aeb4d0;
+  margin-bottom: 30px;
+}
+
+.about-box, .card {
+  background: #151c3b;
+  border: 1px solid #30385f;
+  padding: 25px;
+  border-radius: 16px;
+}
+
+.about-box p {
+  color: #d4d7e8;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 20px;
+}
+
+.card h3 {
+  color: #c4a5ff;
+  margin-bottom: 10px;
+}
+
+.card p, .card li {
+  color: #c5c8dc;
+  font-size: 15px;
+}
+
+.card ul {
+  padding-left: 20px;
+}
+
+.skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.skill {
+  background: #25234c;
+  border: 1px solid #6650a5;
+  padding: 9px 16px;
+  border-radius: 25px;
+  color: #e3d7ff;
+}
+
+.timeline {
+  border-left: 2px solid #8b5cf6;
+  padding-left: 25px;
+  margin-left: 8px;
+}
+
+.timeline-item {
+  margin-bottom: 25px;
+  position: relative;
+}
+
+.timeline-item::before {
+  content: "";
+  position: absolute;
+  left: -33px;
+  top: 8px;
+  width: 13px;
+  height: 13px;
+  border-radius: 50%;
+  background: #b99aff;
+}
+
+.timeline-item h3 {
+  color: #c4a5ff;
+}
+
+.timeline-item p {
+  color: #c5c8dc;
+}
+
+footer {
+  text-align: center;
+  padding: 30px;
+  background: #111735;
+  color: #aeb4d0;
+  border-top: 1px solid #292f58;
+}
+
+@media (max-width: 650px) {
+  header {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+  }
+
+  nav a {
+    margin: 0;
+  }
+
+  section {
+    padding: 55px 7%;
+  }
+
+  .hero {
+    padding: 70px 7%;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">PJ. Portfolio</div>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#education">Education</a>
+    <a href="#skills">Skills</a>
+    <a href="#work">My Work</a>
+    <a href="#achievements">Achievements</a>
+  </nav>
+</header>
+
+<div class="hero">
+  <div class="tag">Welcome to my digital portfolio</div>
+  <h1>Hello, I'm<br><span>Pranjali Chougale.</span></h1>
+  <p>
+    First-Year B.Tech Student | Cybersecurity
+    <br><br>
+    A curious learner exploring technology, creativity
+    and new opportunities. I believe every new skill
+    is a step towards a better future.
+  </p>
+  <a class="btn" href="#about">Explore My Portfolio ↓</a>
+</div>
+
+<section id="about">
+  <h2 class="section-title">About Me</h2>
+  <p class="section-intro">A little introduction about myself.</p>
+  <div class="about-box">
+    <p>
+      I am Pranjali Jaywant Chougale, a first-year B.Tech
+      student in the Cybersecurity Department at TKIET,
+      Warananagar. I enjoy learning new things, exploring
+      technology and improving my skills. I am a quick
+      learner, a good listener and enjoy communicating
+      and working with people. My goal is to keep learning
+      and build a successful future in technology.
+    </p>
+  </div>
+</section>
+
+<section id="education">
+  <h2 class="section-title">Education</h2>
+  <p class="section-intro">My academic journey so far.</p>
+  <div class="timeline">
+    <div class="timeline-item">
+      <h3>School Education</h3>
+      <p>BMV Highschool, Bhuyewadi</p>
+    </div>
+    <div class="timeline-item">
+      <h3>Higher Secondary Education</h3>
+      <p>GKG College, Kolhapur</p>
+    </div>
+    <div class="timeline-item">
+      <h3>Currently Pursuing</h3>
+      <p>B.Tech – Cybersecurity</p>
+      <p>TKIET, Warananagar</p>
+      <p>First Year</p>
+    </div>
+  </div>
+</section>
+
+<section id="skills">
+  <h2 class="section-title">My Skills</h2>
+  <p class="section-intro">Skills I have developed and continue to explore.</p>
+
+  <div class="card" style="margin-bottom:20px">
+    <h3>Technical Skills</h3>
+    <div class="skills">
+      <span class="skill">PowerPoint</span>
+      <span class="skill">Microsoft Excel</span>
+      <span class="skill">AI Tools</span>
+      <span class="skill">Python – Beginner</span>
+      <span class="skill">Cybersecurity – Learning</span>
+    </div>
+  </div>
+
+  <div class="card">
+    <h3>Soft Skills</h3>
+    <div class="skills">
+      <span class="skill">Communication</span>
+      <span class="skill">Quick Learning</span>
+      <span class="skill">Teamwork</span>
+      <span class="skill">Good Listening</span>
+      <span class="skill">Creativity</span>
+      <span class="skill">Adaptability</span>
+    </div>
+  </div>
+</section>
+
+<section id="work">
+  <h2 class="section-title">My Work & Activities</h2>
+  <p class="section-intro">Some of my academic and extracurricular experiences.</p>
+
+  <div class="grid">
+    <div class="card">
+      <h3>AI and Deepfake Scams</h3>
+      <p>
+        An academic presentation exploring artificial
+        intelligence, deepfake technology and the risks
+        of digital scams.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>GDGOC Core Committee</h3>
+      <p>
+        Selected as an exclusive core committee member.
+        Interested in event management, teamwork and
+        helping organize beginner-friendly technical activities.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>Academic Learning</h3>
+      <p>
+        Exploring cybersecurity, programming and
+        technology through first-year engineering studies
+        and practical learning.
+      </p>
+    </div>
+  </div>
+</section>
+
+<section id="achievements">
+  <h2 class="section-title">Certificates & Achievements</h2>
+  <p class="section-intro">Some of my learning experiences and recognitions.</p>
+
+  <div class="grid">
+    <div class="card">
+      <h3>Maha IT Genius – 2022</h3>
+      <p>Participation certificate.</p>
+    </div>
+
+    <div class="card">
+      <h3>National Children's Science Congress – 2022</h3>
+      <p>Project presentation participation certificate.</p>
+    </div>
+
+    <div class="card">
+      <h3>MKCL Olympiad Movement – 2021</h3>
+      <p>Participation and scorecard.</p>
+    </div>
+
+    <div class="card">
+      <h3>Introduction to Python</h3>
+      <p>freeCodeCamp learning progress.</p>
+    </div>
+  </div>
+</section>
+
+<section id="interests">
+  <h2 class="section-title">Interests & Future Goals</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>My Interests</h3>
+      <ul>
+        <li>Cybersecurity and technology</li>
+        <li>Artificial Intelligence</li>
+        <li>Bharatanatyam</li>
+        <li>Gardening</li>
+        <li>Creative learning</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h3>My Goals</h3>
+      <p>
+        To strengthen my technical knowledge, explore
+        new opportunities, develop practical skills and
+        become a confident technology professional.
+      </p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>Thank you for visiting my portfolio!</p>
+  <p>Designed with curiosity and creativity by Pranjali Chougale.</p>
+  <p>© 2026 Pranjali Chougale</p>
+</footer>
+
+</body>
+</html>
